@@ -5,8 +5,9 @@ Static site. Start at `index.html` or share a role directly:
 - `art-director.html`
 - `head-of-production.html`
 - `studio-lead-ai-video.html`
+- `production-development-manager.html`
 
-Each page links to a single-column HTML CV and its matching downloadable PDF. All three role packages work without a build step. Gallery images and previews are local files. Use the carousel arrows or swipe through the previews. **Show more** opens a scrollable index grouped by category. Select a thumbnail for the screen-fit viewer, use its filmstrip, side arrows or the keyboard’s ←/→ keys, and use **Close** or **Escape** to return one level.
+Each page links to a single-column HTML CV and its matching downloadable PDF. All four role packages work without a build step. Gallery images and previews are local files. Use the carousel arrows or swipe through the previews. **Show more** opens a scrollable index grouped by category. Select a thumbnail for the screen-fit viewer, use its filmstrip, side arrows or the keyboard’s ←/→ keys, and use **Close** or **Escape** to return one level.
 
 ## Add a project image on GitHub
 
