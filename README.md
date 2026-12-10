@@ -27,7 +27,8 @@ Each page links to a single-column HTML CV and its matching downloadable PDF. Al
 ```
 
 4. `category` controls grouping in the popup (defaults to `Selected work`). Optionally add `thumb`, a smaller local preview path; otherwise the gallery uses `src` in every view. To introduce a new project, add its key to the manifest and a `<div class="gallery" data-project-gallery="your-key"></div>` inside a `.project-group` with a project heading. The carousel, index and viewer are automatic.
-5. Commit to `main`. Every portfolio that includes that project uses the same gallery entry. Open the page, select **Gallery**, and check the caption and full-size link. To reorder or remove images, reorder or remove entries. Source links remain available where local artwork has not yet been added. Do not upload private briefs, player data, private messages or art without publication clearance.
+5. `videogen-flows` is the shot-by-shot filmmaking tool. Show it only on `studio-lead-ai-video.html`. Keep tool screenshots separate from the Pookie Paws reels and CG Toolkit image studies; the video setup screen is not a finished clip.
+6. Commit to `main`. Every portfolio that includes that project uses the same gallery entry. Open the page, select **Gallery**, and check the caption and full-size link. To reorder or remove images, reorder or remove entries. Source links remain available where local artwork has not yet been added. Do not upload private briefs, player data, private messages or art without publication clearance.
 
 ## Activate GitHub Pages
 

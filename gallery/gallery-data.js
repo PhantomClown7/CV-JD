@@ -88,6 +88,50 @@ window.portfolioGallery = {
   ],
   "indus": [],
   "prime-rush": [],
+  "videogen-flows": [
+    {
+      "src": "gallery/videogen-flows/concept-brief.webp",
+      "thumb": "gallery/videogen-flows/thumbs/concept-brief.webp",
+      "category": "Concept & visual direction",
+      "caption": "Set the creative brief",
+      "alt": "Concept form with visual references, genre choices and a continuity option."
+    },
+    {
+      "src": "gallery/videogen-flows/style-library.webp",
+      "thumb": "gallery/videogen-flows/thumbs/style-library.webp",
+      "category": "Concept & visual direction",
+      "caption": "Choose a visual style",
+      "alt": "A searchable grid of illustrated style previews lets the director compare looks for the film."
+    },
+    {
+      "src": "gallery/videogen-flows/screenplay-to-shots.webp",
+      "thumb": "gallery/videogen-flows/thumbs/screenplay-to-shots.webp",
+      "category": "Script & shot planning",
+      "caption": "Break the screenplay into shots",
+      "alt": "Two screenplay actions: extract the asset catalogue and generate shots from the script."
+    },
+    {
+      "src": "gallery/videogen-flows/shot-timing.webp",
+      "thumb": "gallery/videogen-flows/thumbs/shot-timing.webp",
+      "category": "Script & shot planning",
+      "caption": "Give a shot its timing and palette",
+      "alt": "The opening shot specifies four seconds and a lavender-to-teal dusk palette with lemon-gold accents."
+    },
+    {
+      "src": "gallery/videogen-flows/continuity-board.webp",
+      "thumb": "gallery/videogen-flows/thumbs/continuity-board.webp",
+      "category": "Storyboard & continuity",
+      "caption": "Review continuity across six panels",
+      "alt": "Across six panels, a mouse and a turtle face the same stepping stones by moonlight. Their poses change while their clothes and the riverbank stay consistent."
+    },
+    {
+      "src": "gallery/videogen-flows/video-generation-settings.webp",
+      "thumb": "gallery/videogen-flows/thumbs/video-generation-settings.webp",
+      "category": "Video generation",
+      "caption": "Set up the shot for video generation",
+      "alt": "Video prompt approval, model, resolution and duration controls; the generated-video area is empty."
+    }
+  ],
   "pookie-paws": [
     {
       "src": "gallery/pookie-paws/idli-disaster.webp",
