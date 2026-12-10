@@ -17,7 +17,7 @@ test('every CV names the held position directly below the candidate’s name', (
   }
 });
 
-test('no chooser; each HTML page links only to its own CV document on this site', () => {
+test('no chooser or cross-role links; published CVs link back to their own portfolio', () => {
   const files = fs.readdirSync(root);
   assert.ok(!files.some(n => /^index\./i.test(n)), 'Remove the landing page');
   for (const page of files.filter(n => n.endsWith('.html'))) {
@@ -26,7 +26,11 @@ test('no chooser; each HTML page links only to its own CV document on this site'
     assert.ok(pdf, page);
     const links = [...fs.readFileSync(path.join(root, page), 'utf8').matchAll(/<a\b[^>]*?\bhref\s*=\s*(["'])(.*?)\1/gi)].map(m => m[2]);
     assert.ok(links.includes(pdf), `${page}: missing CV`);
+    const publishedCV = ['studio-lead-ai-video-cv.html', 'head-of-production-cv.html'].includes(page);
+    const portfolio = `${origin}/CV-JD/${role}.html`;
+    if (publishedCV) assert.equal(links.filter(href => href === portfolio).length, 1, `${page}: missing or duplicate portfolio URL`);
     for (const href of links) {
+      if (publishedCV && href === portfolio) continue;
       const url = new URL(href, `${origin}/CV-JD/${page}`);
       if (!href.startsWith('#') && url.origin === origin) assert.equal(url.pathname, `/CV-JD/${pdf}`, `${page}: ${href}`);
     }

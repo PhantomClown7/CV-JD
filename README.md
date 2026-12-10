@@ -7,7 +7,7 @@ Open or share the individual role file directly:
 - `studio-lead-ai-video.html`
 - `production-development-manager.html`
 
-Each portfolio links directly to its own PDF CV. The `*-cv.html` files are standalone reading copies. There is no landing page or navigation between HTML pages. All four role packages work without a build step. Gallery images and previews are local files. Use the carousel arrows or swipe through the previews. **Show more** opens a scrollable gallery grouped by category. Select a thumbnail for the screen-fit viewer, use its filmstrip, side arrows or the keyboard’s ←/→ keys, and use **Close** or **Escape** to return one level.
+Each portfolio links directly to its own PDF CV. The two editions with live portfolios include their own absolute GitHub Pages URL in the contact block of both the HTML and PDF CV. There is no landing page or navigation between different roles. All four role packages work without a build step. Gallery images and previews are local files. Use the carousel arrows or swipe through the previews. **Show more** opens a scrollable gallery grouped by category. Select a thumbnail for the screen-fit viewer, use its filmstrip, side arrows or the keyboard’s ←/→ keys, and use **Close** or **Escape** to return one level.
 
 ## Add a project image on GitHub
 
