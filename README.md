@@ -30,9 +30,9 @@ Each page links to a single-column HTML CV and its matching downloadable PDF. Al
 5. `videogen-flows` is the shot-by-shot filmmaking tool. Show it only on `studio-lead-ai-video.html`. Keep tool screenshots separate from the Pookie Paws reels and CG Toolkit image studies; the video setup screen is not a finished clip.
 6. Commit to `main`. Every portfolio that includes that project uses the same gallery entry. Open the page, select **Gallery**, and check the caption and full-size link. To reorder or remove images, reorder or remove entries. Source links remain available where local artwork has not yet been added. Do not upload private briefs, player data, private messages or art without publication clearance.
 
-## Activate GitHub Pages
+## GitHub Pages
 
-In **Settings → Pages → Build and deployment**, select **Deploy from a branch**, `main`, `/ (root)`, then **Save**. Wait for the Pages deployment to succeed. The expected root is `https://phantomclown7.github.io/CV-JD/`; append a role filename to share that edition. Nothing in this repository enables Pages automatically.
+The website serves only [Studio Lead – AI Video](https://phantomclown7.github.io/CV-JD/studio-lead-ai-video.html) and [Head of Production](https://phantomclown7.github.io/CV-JD/head-of-production.html), with their matching HTML and PDF CVs. The `main` branch keeps all four source editions. Publish updates to the selected pages and their assets on `gh-pages` (`/`); never select `main` as the Pages source or merge the full source tree into `gh-pages`.
 
 ## Credits
 
