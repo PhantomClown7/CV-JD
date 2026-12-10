@@ -1,13 +1,98 @@
-// The project notes and source links remain visible even when an image is unavailable.
-for (const host of document.querySelectorAll('[data-project-gallery]')) {
-  const rows = window.portfolioGallery?.[host.dataset.projectGallery] || [];
-  for (const row of rows) {
-    const local = /^gallery\/(?:[a-z0-9_-]+\/)+[a-z0-9_.-]+\.(webp|jpg|jpeg|png)$/i.test(row.src);
-    const store = /^https:\/\/shared\.akamai\.steamstatic\.com\/store_item_assets\/steam\/apps\/4828830\//.test(row.src);
-    if ((!local && !store) || !row.alt || !row.caption) continue;
-    const fig = document.createElement('figure'), a = document.createElement('a'), image = document.createElement('img'), caption = document.createElement('figcaption');
-    a.href = row.src; image.alt = row.alt; image.loading = 'lazy'; image.decoding = 'async'; caption.textContent = row.caption;
-    image.addEventListener('error', () => fig.remove(), {once:true});
-    a.append(image); fig.append(a, caption); host.append(fig); image.src = row.src;
+(() => {
+  'use strict';
+  const el = (tag, cls, text) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text) n.textContent = text;
+    return n;
+  };
+  const button = (text, label, click, cls) => {
+    const b = el('button', cls, text);
+    b.type = 'button'; b.setAttribute('aria-label', label); b.addEventListener('click', click);
+    return b;
+  };
+  const media = s => typeof s === 'string' && (/^gallery\/(?:[a-z0-9_-]+\/)+[a-z0-9_.-]+\.(webp|jpe?g|png)$/i.test(s) || /^https:\/\/shared\.akamai\.steamstatic\.com\/store_item_assets\/steam\/apps\/4828830\/[a-z0-9_./-]+\.jpg$/i.test(s));
+  function picture(row, preview = true) {
+    const img = el('img'); img.alt = row.alt; img.decoding = 'async';
+    if (preview) img.loading = 'lazy';
+    img.addEventListener('error', () => {
+      if (img.getAttribute('src') !== row.src) { img.src = row.src; return; }
+      img.replaceWith(el('span', 'gb-missing', 'Image unavailable: ' + row.alt));
+    });
+    img.src = preview && media(row.thumb) ? row.thumb : row.src;
+    return img;
   }
-}
+  function modal(kind, title) {
+    const d = el('dialog', 'gb-modal gb-' + kind), head = el('div', 'gb-head');
+    d.setAttribute('aria-label', title);
+    const close = button('×  Close', 'Close ' + (kind === 'viewer' ? 'image viewer' : 'gallery'), () => d.close(), 'gb-control');
+    close.autofocus = true; head.append(el('h2', '', title), close); d.append(head); document.body.append(d);
+    d.addEventListener('close', () => d.remove(), { once: true });
+    return d;
+  }
+  function tile(row, i, open) {
+    const b = button('', 'Enlarge ' + row.caption, () => open(i), 'gb-tile');
+    b.setAttribute('aria-haspopup','dialog'); b.append(picture(row), el('span', 'gb-label', row.caption)); return b;
+  }
+  function view(name, rows, start) {
+    const d = modal('viewer', name), stage = el('div', 'gb-stage'), frame = el('div', 'gb-frame');
+    const caption = el('p', 'gb-current'), strip = el('div', 'gb-strip');
+    caption.setAttribute('aria-live', 'polite'); caption.setAttribute('aria-atomic', 'true');
+    strip.setAttribute('role', 'group'); strip.setAttribute('aria-label', 'Choose an image');
+    let current = start;
+    const move = delta => show((current + delta + rows.length) % rows.length);
+    const prev = button('‹', 'Previous image', () => move(-1), 'gb-prev gb-control');
+    const next = button('›', 'Next image', () => move(1), 'gb-next gb-control');
+    prev.hidden = next.hidden = rows.length === 1;
+    const minis = rows.map((r,i) => {
+      const b = button('', 'View ' + r.caption, () => show(i), 'gb-mini');
+      b.append(picture(r)); strip.append(b); return b;
+    });
+    function show(i) {
+      current = i; const r = rows[i]; frame.replaceChildren(picture(r, false));
+      caption.textContent = `${i+1} / ${rows.length}  ·  ${r.category || 'Selected work'}  ·  ${r.caption}`;
+      minis.forEach((b,k) => { b.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+      const b = minis[i]; strip.scrollLeft += b.getBoundingClientRect().left - strip.getBoundingClientRect().left - (strip.clientWidth-b.offsetWidth)/2;
+    }
+    stage.append(prev, frame, next); d.append(stage, caption, strip);
+    d.addEventListener('keydown', e => {
+      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); move(e.key === 'ArrowLeft' ? -1 : 1); }
+    });
+    d.showModal(); show(start);
+  }
+  function browse(name, rows) {
+    const d = modal('browser', name + ' gallery'), body = el('div', 'gb-scroll');
+    const groups = new Map();
+    rows.forEach((r,i) => { const key = r.category || 'Selected work'; if (!groups.has(key)) groups.set(key, []); groups.get(key).push(i); });
+    for (const [cat, indices] of groups) {
+      const section = el('section', 'gb-category'), grid = el('div', 'gb-grid');
+      section.append(el('h3', '', `${cat} (${indices.length})`), grid);
+      indices.forEach(i => grid.append(tile(rows[i], i, k => view(name, rows, k)))); body.append(section);
+    }
+    d.append(body); d.showModal();
+  }
+  for (const host of document.querySelectorAll('[data-project-gallery]')) {
+    const rows = (window.portfolioGallery?.[host.dataset.projectGallery] || []).filter(r => r && media(r.src) && r.alt && r.caption);
+    if (!rows.length) continue;
+    const name = host.closest('.project-group')?.querySelector('h3')?.textContent || host.dataset.projectGallery;
+    const track = el('div', 'gb-track'), bar = el('div', 'gb-bar'), actions = el('div', 'gb-actions');
+    host.classList.add('gb-carousel'); host.setAttribute('role','region'); host.setAttribute('aria-roledescription','carousel');host.setAttribute('aria-label',name+' images');
+    const step = dir => track.scrollBy({left: dir * (track.firstElementChild.offsetWidth + parseFloat(getComputedStyle(track).columnGap)), behavior:'instant'});
+    const prev = button('‹', 'Previous previews: ' + name, () => step(-1), 'gb-control');
+    const next = button('›', 'Next previews: ' + name, () => step(1), 'gb-control');
+    const more = button('Show more', 'Show more: ' + name, () => browse(name, rows), 'gb-more gb-control');
+    actions.append(prev, next, more); bar.append(el('span', 'gb-total', `${rows.length} ${rows.length===1?'image':'images'}`), actions);
+    more.setAttribute('aria-haspopup','dialog');
+    // Preview each category once before continuing through the series.
+    const first = new Set(), lead = [], rest = [];
+    rows.forEach((r,i) => { (first.has(r.category) ? rest : lead).push(i); first.add(r.category); });
+    for (const i of [...lead,...rest]) track.append(tile(rows[i],i,k => view(name, rows, k)));
+    host.append(bar, track);
+    function limits() {
+      const max = track.scrollWidth-track.clientWidth; prev.hidden = next.hidden = max <= 2;
+      prev.disabled = track.scrollLeft <= 2; next.disabled = track.scrollLeft >= max-2;
+    }
+    track.addEventListener('scroll', limits, {passive:true}); new ResizeObserver(limits).observe(track);limits();
+  }
+})();

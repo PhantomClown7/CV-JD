@@ -6,7 +6,7 @@ Static site. Start at `index.html` or share a role directly:
 - `head-of-production.html`
 - `studio-lead-ai-video.html`
 
-Each page links to a single-column HTML CV and its matching downloadable PDF. All three role packages work without a build step. The Steam still is loaded from the developer's public Steam listing; the Pookie Paws reel covers are local files.
+Each page links to a single-column HTML CV and its matching downloadable PDF. All three role packages work without a build step. Gallery images and previews are local files. Use the carousel arrows or swipe through the previews. **Show more** opens a scrollable index grouped by category. Select a thumbnail for the screen-fit viewer, use its filmstrip, side arrows or the keyboard’s ←/→ keys, and use **Close** or **Escape** to return one level.
 
 ## Add a project image on GitHub
 
@@ -18,13 +18,15 @@ Each page links to a single-column HTML CV and its matching downloadable PDF. Al
 "indus": [
   {
     "src": "gallery/indus/zone-color-key.webp",
+    "category": "Color keys",
     "alt": "Warm foreground rooftops against a cool blue landmark on the skyline",
     "caption": "Indus · zone color key. Direction: Saurabh Bhavsar. Art: credit the producing artist or team."
   }
 ]
 ```
 
-4. Commit to `main`. Every portfolio that includes that project uses the same gallery entry. Open the page, select **Gallery**, and check the caption and full-size link. To reorder or remove images, reorder or remove entries. Source links remain available where local artwork has not yet been added. Do not upload private briefs, player data, private messages or art without publication clearance.
+4. `category` controls grouping in the popup (defaults to `Selected work`). Optionally add `thumb`, a smaller local preview path; otherwise the gallery uses `src` in every view. To introduce a new project, add its key to the manifest and a `<div class="gallery" data-project-gallery="your-key"></div>` inside a `.project-group` with a project heading. The carousel, index and viewer are automatic.
+5. Commit to `main`. Every portfolio that includes that project uses the same gallery entry. Open the page, select **Gallery**, and check the caption and full-size link. To reorder or remove images, reorder or remove entries. Source links remain available where local artwork has not yet been added. Do not upload private briefs, player data, private messages or art without publication clearance.
 
 ## Activate GitHub Pages
 
@@ -32,4 +34,4 @@ In **Settings → Pages → Build and deployment**, select **Deploy from a branc
 
 ## Credits
 
-Pookie Paws is Saurabh Bhavsar’s independent AI video series. Displayed audience and reel counts are an Instagram snapshot, not combined reach or YouTube metrics. Game and studio recognition belongs to the named games and studios. Chakra Petch is bundled under its SIL Open Font License (`assets/OFL.txt`).
+Pookie Paws is Saurabh Bhavsar’s independent AI video series. Displayed audience and reel counts are an Instagram snapshot, not combined reach or YouTube metrics. Game and studio recognition belongs to the named games and studios. CG Toolkit includes interface crops and generated design studies. The Whisper in the Halls pre-alpha screenshots are from [FreakGang Interactive’s official gallery](https://freakganginteractive.com/with/). Chakra Petch is bundled under its SIL Open Font License (`assets/OFL.txt`).
