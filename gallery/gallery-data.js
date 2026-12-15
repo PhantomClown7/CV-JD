@@ -169,6 +169,90 @@ window.portfolioGallery = {
       "category": "Courtyards at dusk",
       "caption": "Under the striped canopy",
       "alt": "Striped fabric spans a tiled court with patterned rugs, floor cushions, plants and a warmly lit doorway."
+    },
+    {
+      "src": "gallery/indus-prime-rush/lotus-overhead.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/lotus-overhead.webp",
+      "category": "Virlok · Indus",
+      "caption": "Lotus in plan",
+      "alt": "A pink lotus sits on a polygonal platform at the center of a symmetrical courtyard. Long white roof beams point toward it from the edges."
+    },
+    {
+      "src": "gallery/indus-prime-rush/crystal-roofline.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/crystal-roofline.webp",
+      "category": "Virlok · Indus",
+      "caption": "The crystal-topped towers",
+      "alt": "Rose-colored roofs and blue crystal finials rise behind a plaza of narrow blue channels, geometric lawns and stepped paths."
+    },
+    {
+      "src": "gallery/indus-prime-rush/roof-pavilions.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/roof-pavilions.webp",
+      "category": "Virlok · Indus",
+      "caption": "A garden on the roof",
+      "alt": "Two octagonal pavilions stand on a tiled roof terrace with cyan trim. A pink parasol and tree branches fill the near edge."
+    },
+    {
+      "src": "gallery/indus-prime-rush/hillside-smokestacks.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/hillside-smokestacks.webp",
+      "category": "Hillside & coast",
+      "caption": "Prime Rush · Smokestacks above the hillside",
+      "alt": "Twin smokestacks rise above colorful hillside homes and factory roofs. Buses, utility lines and stairways give scale to the streets below."
+    },
+    {
+      "src": "gallery/indus-prime-rush/corner-cafe.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/corner-cafe.webp",
+      "category": "Hillside & coast",
+      "caption": "The corner café",
+      "alt": "An open upper floor overlooks a street junction. A yellow-green umbrella, a cable reel and a blue dumpster mark different sides of the crossing."
+    },
+    {
+      "src": "gallery/indus-prime-rush/stilt-house-inlet.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/stilt-house-inlet.webp",
+      "category": "Hillside & coast",
+      "caption": "Stilt houses at the inlet",
+      "alt": "Small boats sit beside timber piers and colorful stilt houses on turquoise water. A bridge support frames the inlet on the right."
+    },
+    {
+      "src": "gallery/indus-prime-rush/rock-arch-pavilion.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/rock-arch-pavilion.webp",
+      "category": "Desert landmarks",
+      "caption": "The pavilion below the rock arch",
+      "alt": "An open, tier-roof pavilion rises from a rectangular terrace. Ramps cross the sand toward a smaller pavilion, with a natural rock arch beyond."
+    },
+    {
+      "src": "gallery/indus-prime-rush/striped-camp.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/striped-camp.webp",
+      "category": "Desert landmarks",
+      "caption": "The striped encampment",
+      "alt": "Dark tents with cream stripes and small lamps line a sandy track. A tent fills the right foreground; palms and angular towers mark the distance."
+    },
+    {
+      "src": "gallery/indus-prime-rush/canyon-shade-sails.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/canyon-shade-sails.webp",
+      "category": "Desert landmarks",
+      "caption": "Shade sails along the canyon",
+      "alt": "White shade sails and kiosks recede along a paved lane between tan cliffs and a tall dark wall patterned with triangles."
+    },
+    {
+      "src": "gallery/indus-prime-rush/ribbed-garden-shelters.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/ribbed-garden-shelters.webp",
+      "category": "Courtyards at dusk",
+      "caption": "Pools of light on the lawn",
+      "alt": "Round timber-colored shelters stand on illuminated platforms. Curved paths and stepping stones cross the lawn toward the blue-lit facade."
+    },
+    {
+      "src": "gallery/indus-prime-rush/roof-terraces.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/roof-terraces.webp",
+      "category": "Courtyards at dusk",
+      "caption": "Across the roof terraces",
+      "alt": "Flat terracotta roofs overlap above lit lanes and planted courts. A striped awning fills one corner and a turquoise pool picks out an upper terrace."
+    },
+    {
+      "src": "gallery/indus-prime-rush/lantern-court.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/lantern-court.webp",
+      "category": "Courtyards at dusk",
+      "caption": "The long garden court",
+      "alt": "Two narrow planting beds lead across a paved court toward warm-lit doorways. Distant towers rise above the low roofs against a purple sky."
     }
   ],
   "videogen-flows": [
