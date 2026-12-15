@@ -1,4 +1,3 @@
-// Add approved images under their project key. See README.md.
 window.portfolioGallery = {
   "whisper": [
     {
@@ -86,8 +85,92 @@ window.portfolioGallery = {
       "alt": "First-person view of a handheld tool at the hardware of a dark door."
     }
   ],
-  "indus": [],
-  "prime-rush": [],
+  "indus-prime-rush": [
+    {
+      "src": "gallery/indus-prime-rush/planet-gate.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/planet-gate.webp",
+      "category": "Virlok · Indus",
+      "caption": "The planetary gate",
+      "alt": "Orange Indus banners and a sequence of pointed arches frame a closed gate beneath a luminous planet."
+    },
+    {
+      "src": "gallery/indus-prime-rush/floating-world.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/floating-world.webp",
+      "category": "Virlok · Indus",
+      "caption": "Above the floating world",
+      "alt": "Roads cross green rock plateaus beneath suspended architectural masses; a white spire and a pink lotus punctuate the haze."
+    },
+    {
+      "src": "gallery/indus-prime-rush/lotus-pond.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/lotus-pond.webp",
+      "category": "Virlok · Indus",
+      "caption": "Bridges over the lotus pond",
+      "alt": "Narrow bridges connect gold-domed pavilions around a blue pond; a raised tower closes the garden axis."
+    },
+    {
+      "src": "gallery/indus-prime-rush/portrait-passage.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/portrait-passage.webp",
+      "category": "Virlok · Indus",
+      "caption": "The portrait passage",
+      "alt": "Two illuminated portraits flank a terracotta corridor. Cyan floor strips lead to a cool blue opening."
+    },
+    {
+      "src": "gallery/indus-prime-rush/hillside-court.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/hillside-court.webp",
+      "category": "Hillside & coast",
+      "caption": "Prime Rush · A court between the houses",
+      "alt": "A green-and-ochre football court with blue goals sits below brick and plaster rooftops in a coastal hillside neighborhood."
+    },
+    {
+      "src": "gallery/indus-prime-rush/beachfront.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/beachfront.webp",
+      "category": "Hillside & coast",
+      "caption": "From beach to skyline",
+      "alt": "Palm shadows cross the sand below a wave-patterned promenade, a bus route, mid-rise blocks and taller towers."
+    },
+    {
+      "src": "gallery/indus-prime-rush/street-ramp.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/street-ramp.webp",
+      "category": "Hillside & coast",
+      "caption": "Prime Rush · The hillside at street height",
+      "alt": "A plank ramp climbs toward a green facade above shuttered shops; a striped kiosk sits to the right below stacked homes."
+    },
+    {
+      "src": "gallery/indus-prime-rush/canyon-landmark.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/canyon-landmark.webp",
+      "category": "Desert landmarks",
+      "caption": "A landmark inside the road loop",
+      "alt": "Tapered fins rise above white sail-like roofs, framed by a road loop, palms and layered sandstone cliffs."
+    },
+    {
+      "src": "gallery/indus-prime-rush/copper-and-teal.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/copper-and-teal.webp",
+      "category": "Desert landmarks",
+      "caption": "Copper facets and teal fins",
+      "alt": "Warm light rakes a faceted copper-colored block beside a teal finned facade; buses, steps and fountains establish its scale."
+    },
+    {
+      "src": "gallery/indus-prime-rush/fortress-passages.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/fortress-passages.webp",
+      "category": "Courtyards at dusk",
+      "caption": "Stairs through the lit walls",
+      "alt": "Amber uplights pick out crenellated walls, stairs and elevated walkways; pale fabric spans the passages at left."
+    },
+    {
+      "src": "gallery/indus-prime-rush/relief-market.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/relief-market.webp",
+      "category": "Courtyards at dusk",
+      "caption": "The camel-relief market wall",
+      "alt": "Large camel reliefs rise against blue wall panels above illuminated kiosks and planters along a paved promenade."
+    },
+    {
+      "src": "gallery/indus-prime-rush/canopy-court.webp",
+      "thumb": "gallery/indus-prime-rush/thumbs/canopy-court.webp",
+      "category": "Courtyards at dusk",
+      "caption": "Under the striped canopy",
+      "alt": "Striped fabric spans a tiled court with patterned rugs, floor cushions, plants and a warmly lit doorway."
+    }
+  ],
   "videogen-flows": [
     {
       "src": "gallery/videogen-flows/1.png",
