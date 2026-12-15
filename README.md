@@ -11,17 +11,18 @@ Each portfolio links directly to its own PDF CV. The two editions with live port
 
 ## Add a project image on GitHub
 
-1. Prepare an image you are cleared to publish, ideally a compressed WebP or JPG. Choose the matching project key from `gallery/gallery-data.js` (for example `indus`, `prime-rush`, `whisper`, `into-the-wilds`, `barrel-barrage`, `cg-toolkit`, `match-viz`, or `pookie-paws`).
+1. Prepare an image you are cleared to publish, ideally a compressed WebP or JPG. Choose the matching project key from `gallery/gallery-data.js` (for example `indus-prime-rush`, `whisper`, `into-the-wilds`, `barrel-barrage`, `cg-toolkit`, `match-viz`, or `pookie-paws`). The Indus & Prime Rush gallery is shared by Art Director and Head of Production only; use the one combined entry, not two copies.
 2. Upload the file under `gallery/PROJECT-KEY/`. If the folder does not exist, create it first in GitHub using **Add file → Create new file**, enter `gallery/PROJECT-KEY/.gitkeep` and commit. Open that folder, then use **Add file → Upload files**. Use lowercase letters, numbers and hyphens in filenames.
-3. Edit `gallery/gallery-data.js`. Add an object inside the correct project's square brackets. Separate entries with a comma. For example, after uploading `gallery/indus/zone-color-key.webp`, the `indus` entry could read:
+3. Edit `gallery/gallery-data.js`. Add an object inside the correct project's square brackets. Separate entries with a comma. For example, this image in the combined gallery has a distinct preview and full frame:
 
 ```js
-"indus": [
+"indus-prime-rush": [
   {
-    "src": "gallery/indus/zone-color-key.webp",
-    "category": "Color keys",
-    "alt": "Warm foreground rooftops against a cool blue landmark on the skyline",
-    "caption": "Indus · zone color key. Direction: Saurabh Bhavsar. Art: credit the producing artist or team."
+    "src": "gallery/indus-prime-rush/planet-gate.webp",
+    "thumb": "gallery/indus-prime-rush/thumbs/planet-gate.webp",
+    "category": "Virlok · Indus",
+    "alt": "Orange Indus banners and a sequence of pointed arches frame a closed gate beneath a luminous planet.",
+    "caption": "The planetary gate"
   }
 ]
 ```
