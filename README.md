@@ -3,7 +3,7 @@
 Open or share the individual role file directly:
 
 - `art-director.html`
-- `head-of-production.html`
+- `a-d-d.html` (Head of Production edition)
 - `studio-lead-ai-video.html`
 - `production-development-manager.html`
 
@@ -31,7 +31,7 @@ Each portfolio links directly to its own PDF CV. The two editions with live port
 
 ## GitHub Pages
 
-The website serves only [Studio Lead – AI Video](https://phantomclown7.github.io/CV-JD/studio-lead-ai-video.html) and [Head of Production](https://phantomclown7.github.io/CV-JD/head-of-production.html), with their matching HTML and PDF CVs. The `main` branch keeps all four source editions. Publish updates to the selected pages and their assets on `gh-pages` (`/`); never select `main` as the Pages source or merge the full source tree into `gh-pages`.
+The website serves only [Studio Lead – AI Video](https://phantomclown7.github.io/CV-JD/studio-lead-ai-video.html) and [Head of Production](https://phantomclown7.github.io/CV-JD/a-d-d.html), with their matching HTML and PDF CVs. The latter uses [`a-d-d-cv.html`](https://phantomclown7.github.io/CV-JD/a-d-d-cv.html) and [`a-d-d-cv.pdf`](https://phantomclown7.github.io/CV-JD/a-d-d-cv.pdf). The `main` branch keeps all four source editions. Publish updates to the selected pages and their assets on `gh-pages` (`/`); never select `main` as the Pages source or merge the full source tree into `gh-pages`.
 
 ## Credits
 

@@ -20,13 +20,15 @@ test('every CV names the held position directly below the candidate’s name', (
 test('no chooser or cross-role links; published CVs link back to their own portfolio', () => {
   const files = fs.readdirSync(root);
   assert.ok(!files.some(n => /^index\./i.test(n)), 'Remove the landing page');
+  for (const n of ['a-d-d.html', 'a-d-d-cv.html', 'a-d-d-cv.pdf']) assert.ok(files.includes(n), n);
+  for (const n of ['head-of-production.html', 'head-of-production-cv.html', 'Saurabh-Bhavsar-Head-of-Production-CV-V6.pdf']) assert.ok(!files.includes(n), n);
   for (const page of files.filter(n => n.endsWith('.html'))) {
     const role = page.replace(/(?:-cv)?\.html$/, '');
-    const pdf = files.find(n => n.toLowerCase() === `saurabh-bhavsar-${role}-cv-v6.pdf`);
+    const pdf = files.find(n => n.toLowerCase() === (role === 'a-d-d' ? 'a-d-d-cv.pdf' : `saurabh-bhavsar-${role}-cv-v6.pdf`));
     assert.ok(pdf, page);
     const links = [...fs.readFileSync(path.join(root, page), 'utf8').matchAll(/<a\b[^>]*?\bhref\s*=\s*(["'])(.*?)\1/gi)].map(m => m[2]);
     assert.ok(links.includes(pdf), `${page}: missing CV`);
-    const publishedCV = ['studio-lead-ai-video-cv.html', 'head-of-production-cv.html'].includes(page);
+    const publishedCV = ['studio-lead-ai-video-cv.html', 'a-d-d-cv.html'].includes(page);
     const portfolio = `${origin}/CV-JD/${role}.html`;
     if (publishedCV) assert.equal(links.filter(href => href === portfolio).length, 1, `${page}: missing or duplicate portfolio URL`);
     for (const href of links) {

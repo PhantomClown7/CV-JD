@@ -22,7 +22,7 @@ test('all portfolios mount one shared map gallery, with official credits and no 
     assert.doesNotMatch(h, /data-project-gallery="(?:indus|prime-rush)"/);
     if (wanted) {
       assert.equal(h.split(`id="gallery-${key}"`).length - 1, 1, page);
-      if (['art-director.html', 'head-of-production.html'].includes(page)) {
+      if (['art-director.html', 'a-d-d.html'].includes(page)) {
         for (const id of ['indus', 'prime-rush']) assert.equal(h.split(`id="gallery-${id}"`).length - 1, 1, page);
       }
       assert.ok(h.includes(`href="#gallery-${key}"`));
