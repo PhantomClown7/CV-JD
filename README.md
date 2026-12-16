@@ -11,7 +11,7 @@ Each portfolio links directly to its own PDF CV. The two editions with live port
 
 ## Add a project image on GitHub
 
-1. Prepare an image you are cleared to publish, ideally a compressed WebP or JPG. Choose the matching project key from `gallery/gallery-data.js` (for example `indus-prime-rush`, `whisper`, `into-the-wilds`, `barrel-barrage`, `cg-toolkit`, `match-viz`, or `pookie-paws`). The Indus & Prime Rush gallery is shared by Art Director and Head of Production only; use the one combined entry, not two copies.
+1. Prepare an image you are cleared to publish, ideally a compressed WebP or JPG. Choose the matching project key from `gallery/gallery-data.js` (for example `indus-prime-rush`, `whisper`, `into-the-wilds`, `barrel-barrage`, `cg-toolkit`, `match-viz`, or `pookie-paws`). All four portfolios use the same Indus & Prime Rush gallery. Add or reorder images in that one entry; do not duplicate the media per role or add it to the CVs.
 2. Upload the file under `gallery/PROJECT-KEY/`. If the folder does not exist, create it first in GitHub using **Add file → Create new file**, enter `gallery/PROJECT-KEY/.gitkeep` and commit. Open that folder, then use **Add file → Upload files**. Use lowercase letters, numbers and hyphens in filenames.
 3. Edit `gallery/gallery-data.js`. Add an object inside the correct project's square brackets. Separate entries with a comma. For example, this image in the combined gallery has a distinct preview and full frame:
 
@@ -20,16 +20,14 @@ Each portfolio links directly to its own PDF CV. The two editions with live port
   {
     "src": "gallery/indus-prime-rush/planet-gate.webp",
     "thumb": "gallery/indus-prime-rush/thumbs/planet-gate.webp",
-    "category": "Virlok · Indus",
-    "alt": "Orange Indus banners and a sequence of pointed arches frame a closed gate beneath a luminous planet.",
-    "caption": "The planetary gate"
+    "alt": "Orange Indus banners and a sequence of pointed arches frame a closed gate beneath a luminous planet."
   }
 ]
 ```
 
-4. `category` controls grouping in the popup (defaults to `Selected work`). Optionally add `thumb`, a smaller local preview path; otherwise the gallery uses `src` in every view. To introduce a new project, add its key to the manifest and a `<div class="gallery" data-project-gallery="your-key"></div>` inside a `.project-group` with a project heading. The carousel, index and viewer are automatic.
+4. For Indus & Prime Rush use only `src`, `thumb` and descriptive `alt` text. Its carousel, thumbnail index and viewer show no image titles, captions or category tags. Other projects retain `caption` and use `category` for grouping (defaults to `Selected work`); their `thumb` is optional. To introduce a new project, add its key to the manifest and a `<div class="gallery" data-project-gallery="your-key"></div>` inside a `.project-group` with a project heading.
 5. `videogen-flows` is the shot-by-shot filmmaking tool. Show it only on `studio-lead-ai-video.html`. Keep tool screenshots separate from the Pookie Paws reels and CG Toolkit image studies; the video setup screen is not a finished clip.
-6. Commit to `main`. Every portfolio that includes that project uses the same gallery entry. Open the page, select **Gallery**, and check the caption and full-size link. To reorder or remove images, reorder or remove entries. Source links remain available where local artwork has not yet been added. Do not upload private briefs, player data, private messages or art without publication clearance.
+6. Commit to `main`. Every portfolio that includes that project uses the same gallery entry. Open the page, select **Gallery**, and check the previews and full-size viewer. To reorder or remove images, reorder or remove entries. Source links remain available where local artwork has not yet been added. Do not upload private briefs, player data, private messages or art without publication clearance.
 
 ## GitHub Pages
 

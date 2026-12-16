@@ -6,11 +6,12 @@ const path = require('node:path');
 const root = path.join(__dirname, '..');
 const text = fs.readFileSync(path.join(root,'gallery/gallery-data.js'),'utf8');
 const data = JSON.parse(text.slice(text.indexOf(' = ')+3).trim().replace(/;$/, ''));
-test('every gallery entry has a unique source, display text and a usable image path', () => {
-  for (const rows of Object.values(data)) {
+test('every gallery entry has alt text and a usable image path; captioned galleries keep their labels', () => {
+  for (const [key, rows] of Object.entries(data)) {
     assert.equal(new Set(rows.map(r => r.src)).size, rows.length);
     for (const row of rows) {
-      assert.ok(row.alt?.trim() && row.caption?.trim());
+      assert.ok(row.alt?.trim());
+      if (key !== 'indus-prime-rush') assert.ok(row.caption?.trim());
       for (const src of [row.src, row.thumb].filter(Boolean)) {
         if (/^https:\/\/shared\.akamai\.steamstatic\.com\/store_item_assets\/steam\/apps\/4828830\//.test(src)) continue;
         assert.match(src,/^gallery\/(?:[a-z0-9_-]+\/)+[a-z0-9_.-]+\.(?:webp|jpe?g|png)$/i);
