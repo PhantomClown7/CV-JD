@@ -22,7 +22,7 @@ test('every gallery entry has alt text and a usable image path; captioned galler
 });
 
 test('artwork and shot review use separate full images and previews', () => {
-  for (const [key, count] of [['selected-art', 6], ['videogen-flows', 9]]) {
+  for (const [key, count] of [['selected-art', 3], ['maskgun', 3], ['blyss', 3], ['videogen-flows', 9]]) {
     assert.equal(data[key].length, count);
     for (const row of data[key]) assert.ok(row.thumb.startsWith(`gallery/${key}/thumbs/`));
   }
