@@ -488,46 +488,71 @@ window.portfolioGallery = {
   "match-viz": [],
   "selected-art": [
     {
-      "src": "gallery/selected-art/hungry-ham.webp",
-      "thumb": "gallery/selected-art/thumbs/hungry-ham.webp",
-      "category": "Selected artwork",
-      "caption": "Hungry Ham",
-      "alt": "An orange hamster in a blue cap listens to music on a tiny grassy island."
-    },
-    {
       "src": "gallery/selected-art/savannah.webp",
       "thumb": "gallery/selected-art/thumbs/savannah.webp",
-      "category": "Selected artwork",
+      "category": "3D artwork",
       "caption": "Into the Wild · Savannah",
       "alt": "Golden grass and warm baobab trunks stand out against distant trees in the mist."
     },
     {
-      "src": "gallery/selected-art/zorbs.webp",
-      "thumb": "gallery/selected-art/thumbs/zorbs.webp",
-      "category": "Selected artwork",
-      "caption": "Zorbs · Unused character concepts",
-      "alt": "A slender creature with striped horns stands beside a stocky turquoise monster with orange arms."
-    },
-    {
-      "src": "gallery/selected-art/airport.webp",
-      "thumb": "gallery/selected-art/thumbs/airport.webp",
-      "category": "Selected artwork",
-      "caption": "MaskGun · Airport rework concept",
-      "alt": "Scattered luggage, cracked glass and caution tape lead toward the MaskGun International sign."
-    },
-    {
-      "src": "gallery/selected-art/blyss.webp",
-      "thumb": "gallery/selected-art/thumbs/blyss.webp",
-      "category": "Selected artwork",
-      "caption": "Blyss · Promotional artwork",
-      "alt": "Coral skies, striped balloons and angular mountains frame the white Blyss lettering."
-    },
-    {
       "src": "gallery/selected-art/lava.webp",
       "thumb": "gallery/selected-art/thumbs/lava.webp",
-      "category": "Selected artwork",
+      "category": "3D artwork",
       "caption": "Lava floor · Substance Designer",
       "alt": "Glowing orange fissures separate dark rock plates on a material preview sphere."
+    },
+    {
+      "src": "gallery/selected-art/bark.webp",
+      "thumb": "gallery/selected-art/thumbs/bark.webp",
+      "category": "3D artwork",
+      "caption": "Tree bark · Substance Designer",
+      "alt": "Light catches the raised grain between deep grooves in a weathered bark material."
+    }
+  ],
+  "maskgun": [
+    {
+      "src": "gallery/maskgun/courtyard.webp",
+      "thumb": "gallery/maskgun/thumbs/courtyard.webp",
+      "category": "SuperGaming · Google Play",
+      "caption": "Courtyard gameplay",
+      "alt": "Red railings frame a carved stone face in a leafy courtyard."
+    },
+    {
+      "src": "gallery/maskgun/maps.webp",
+      "thumb": "gallery/maskgun/thumbs/maps.webp",
+      "category": "SuperGaming · Google Play",
+      "caption": "Map selection",
+      "alt": "Blizzard, Courtyard and Ryokan side by side in the official map preview."
+    },
+    {
+      "src": "gallery/maskgun/arena.webp",
+      "thumb": "gallery/maskgun/thumbs/arena.webp",
+      "category": "SuperGaming · Google Play",
+      "caption": "Spectator view",
+      "alt": "An elevated camera looks across the arena in a spectator mode preview."
+    }
+  ],
+  "blyss": [
+    {
+      "src": "gallery/blyss/lake.webp",
+      "thumb": "gallery/blyss/thumbs/lake.webp",
+      "category": "Dropout Games · Blyss",
+      "caption": "Lakeside",
+      "alt": "White tiles sit above coral water between two docks and a swan."
+    },
+    {
+      "src": "gallery/blyss/forest.webp",
+      "thumb": "gallery/blyss/thumbs/forest.webp",
+      "category": "Dropout Games · Blyss",
+      "caption": "Woodland",
+      "alt": "A white puzzle board stands out against dark blue woodland."
+    },
+    {
+      "src": "gallery/blyss/desert.webp",
+      "thumb": "gallery/blyss/thumbs/desert.webp",
+      "category": "Dropout Games · Blyss",
+      "caption": "Desert",
+      "alt": "A golden landscape with cacti and railway tracks surrounds the puzzle tiles."
     }
   ]
 };
