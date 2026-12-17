@@ -249,6 +249,27 @@ window.portfolioGallery = {
       "category": "Video generation",
       "caption": "Set up the shot for video generation",
       "alt": "Video prompt approval, model, resolution and duration controls; the generated-video area is empty."
+    },
+    {
+      "src": "gallery/videogen-flows/shot-evidence.webp",
+      "thumb": "gallery/videogen-flows/thumbs/shot-evidence.webp",
+      "category": "Shot review & storyboarding",
+      "caption": "Compare proposed references",
+      "alt": "Green checks and red crosses separate approved and rejected references for a checkpoint scene."
+    },
+    {
+      "src": "gallery/videogen-flows/linked-assets.webp",
+      "thumb": "gallery/videogen-flows/thumbs/linked-assets.webp",
+      "category": "Shot review & storyboarding",
+      "caption": "Review linked assets",
+      "alt": "A nine-second shot brief sits above the linked character, location and prop records and their review states."
+    },
+    {
+      "src": "gallery/videogen-flows/storyboard.webp",
+      "thumb": "gallery/videogen-flows/thumbs/storyboard.webp",
+      "category": "Shot review & storyboarding",
+      "caption": "Build the six-panel storyboard",
+      "alt": "Timed prompts and ordered references sit beside six panels of a courier approaching a checkpoint at dusk."
     }
   ],
   "pookie-paws": [
@@ -464,5 +485,49 @@ window.portfolioGallery = {
       "alt": "Red-bladed warrior, flying longships and a futuristic castle beneath an aurora."
     }
   ],
-  "match-viz": []
+  "match-viz": [],
+  "selected-art": [
+    {
+      "src": "gallery/selected-art/hungry-ham.webp",
+      "thumb": "gallery/selected-art/thumbs/hungry-ham.webp",
+      "category": "Selected artwork",
+      "caption": "Hungry Ham",
+      "alt": "An orange hamster in a blue cap listens to music on a tiny grassy island."
+    },
+    {
+      "src": "gallery/selected-art/savannah.webp",
+      "thumb": "gallery/selected-art/thumbs/savannah.webp",
+      "category": "Selected artwork",
+      "caption": "Into the Wild · Savannah",
+      "alt": "Golden grass and warm baobab trunks stand out against distant trees in the mist."
+    },
+    {
+      "src": "gallery/selected-art/zorbs.webp",
+      "thumb": "gallery/selected-art/thumbs/zorbs.webp",
+      "category": "Selected artwork",
+      "caption": "Zorbs · Unused character concepts",
+      "alt": "A slender creature with striped horns stands beside a stocky turquoise monster with orange arms."
+    },
+    {
+      "src": "gallery/selected-art/airport.webp",
+      "thumb": "gallery/selected-art/thumbs/airport.webp",
+      "category": "Selected artwork",
+      "caption": "MaskGun · Airport rework concept",
+      "alt": "Scattered luggage, cracked glass and caution tape lead toward the MaskGun International sign."
+    },
+    {
+      "src": "gallery/selected-art/blyss.webp",
+      "thumb": "gallery/selected-art/thumbs/blyss.webp",
+      "category": "Selected artwork",
+      "caption": "Blyss · Promotional artwork",
+      "alt": "Coral skies, striped balloons and angular mountains frame the white Blyss lettering."
+    },
+    {
+      "src": "gallery/selected-art/lava.webp",
+      "thumb": "gallery/selected-art/thumbs/lava.webp",
+      "category": "Selected artwork",
+      "caption": "Lava floor · Substance Designer",
+      "alt": "Glowing orange fissures separate dark rock plates on a material preview sphere."
+    }
+  ]
 };
